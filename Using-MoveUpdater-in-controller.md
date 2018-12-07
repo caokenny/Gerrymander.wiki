@@ -12,5 +12,5 @@ Every-time you execute a move, it needs to be passed to client side to update th
 When algorithm is done with 10 iterations or whatever condition you have it on, make a new MoveUpdater Object and call setUpdates() to the list of MoveUpdates you have. Return that MoveUpdater.
 ![](https://user-images.githubusercontent.com/31998828/49627657-0945df80-f9ae-11e8-8b45-4685bd92ed24.png)
 
-On your controller side, you call your algorithm to do 10 iterations and it should return that MoveUpdate you just returned before. Now you can just return that MoveUpdater Object you got and it will be automatically parse to JSON to client side for reading.
+On your controller side, you call your algorithm to do 10 iterations and it should return that MoveUpdater you just return before. Now you can just return that MoveUpdater Object you got and it will automatically be parsed to JSON to client side for reading.
 ![](https://user-images.githubusercontent.com/31998828/49627484-157d6d00-f9ad-11e8-8560-b19aebc940ef.png)
